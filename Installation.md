@@ -1,3 +1,5 @@
+--- Installation getestet unter Debian 12 Bookwork (Raspberry Pi OS Lite 64-bit) auf Raspberry Pi 4 ---
+
 `apt-get install git vlc mplayer streamripper ffmpeg curl`  
 
 NTP Server eintragen:  
