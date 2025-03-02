@@ -1,59 +1,54 @@
-Player Recorder installieren
-`apt-get install git vlc mplayer streamripper ffmpeg`
+'apt-get install git vlc mplayer streamripper ffmpeg curl'
 
 NTP Server eintragen:
-`nano /etc/systemd/timesyncd.conf`
+'nano /etc/systemd/timesyncd.conf'
 
-Install pm2 unter /usr/bin/pm2
+Überprüfen mit 'timedatectl' (NTP service: active) und 'systemctl status systemd-timesyncd'
 
-`sudo apt update`
+Installation pm2 unter /usr/bin/pm2:
+'curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -'
+'apt-get install nodejs'
 
-`sudo apt install -y curl`
+'node -v' zeigt node-Version (v22.x.x)
+'npm -v' zeigt npm-Version
 
-`curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -`
+'npm install -g pm2 --prefix /usr/lib/node_modules'
+'ln -s /usr/lib/node_modules/bin/pm2 /usr/bin/pm2'
+'pm2 -v' zeigt pm2-version
 
-`sudo apt install -y nodejs`
+Repository kopieren:
+'git clone https://github.com/WebDaD/awas.git'
 
-`node -v  # Should show v22.x.x`
+Installation Dependencies:
+'cd awas'
+'npm install'
 
-`npm -v   # Should show the npm version`
+In /var/awas/database Ordner anlegen:
+'mkdir archive crons records users'
 
-`sudo npm install -g pm2 --prefix /usr/lib/node_modules`
+User-File in users kopieren (sonst kein Login möglich):
+'cp -r /root/awas/database/users/* /var/awas/database/users/'
+(Benutzer und Passwort: test)
 
-`sudo ln -s /usr/lib/node_modules/bin/pm2 /usr/bin/pm2`
+'chmod -R 777 /var/awas/'
 
-`pm2 -v  # Should show the PM2 version`
+Benutzer für VLC anlegen:
+'adduser vlc'
+(Passwort: vlc)
 
+Swap auf 8 GB erhöhen:
+'nano /etc/dphys-swapfile'
+CONF_SWAPSIZE=8000
+CONF_MAXSWAP=8000
 
-Repository klonen:
-`git clone https://github.com/WebDaD/awas.git`
-
-Install Dependencies:
-`cd awas`
-
-`npm install`
-
-`In /var/awas/database Ordner anlegen:`
-`mkdir archive crons records users`
-
-User-File in users kopieren (sonst kein Login möglich)
-
-`cp -r /root/awas/database/users/* /var/awas/database/users/`
-
-`sudo chmod -R 777 /var/awas/`
-
-Benutzer für VLC anlegen (Passwort: vlc)
-`adduser vlc`
+Überprüfen nach Neustart mit 'htop'
 
 Manuell starten und testen:
-`pm2 start /root/awas/app.js --name awas -- 8080`
-
-App should run.
+'pm2 start /root/awas/app.js --name awas -- 80'
 
 Überprüfen:
-`pm2 status`
+'pm2 status'
 
 Wenn alles ok und korrekt gestartet, Autostart aktivieren:
-`pm2 save`
-
-`pm2 startup systemd`
+'pm2 save'
+'pm2 startup systemd'
