@@ -14,6 +14,8 @@
 
 - mplayer kann zwar an sich Video, ist in AWAS aber nur für Audio vorgesehen.
 
+- streamripper kann kein HTTPS und manche Einstellungen von Shoutcast- oder Icecast-Servern nicht korrekt verarbeiten.
+
 - vlc kann keine passwortgeschützten Streams verarbeiten. Für die anderen Ripper müssen die Daten in der URL angegeben werden (http://Benutzer:Passwort@url.com).
 
 - Werden in der Stream-URL Sonderzeichen wie ?, &, % oder = verwendet, kann es evtl. notwendig sein, die gesamte URL in Anführungszeichen ("") zu setzen.
