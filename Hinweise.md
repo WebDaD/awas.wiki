@@ -1,4 +1,4 @@
-- Datum/Uhrzeit und Dateiendung werden automatisch angefügt. Im Feld Dateinamen muss daher nur eingegeben werden, was davor stehen soll.
+- Datum/Uhrzeit und Dateiendung werden im Dateinamen automatisch angefügt. Im Feld Dateinamen muss daher nur eingegeben werden, was vor dem Datum stehen soll.
 
 - Für Videostreams ist ts als Dateityp zu bevorzugen.
 
@@ -8,14 +8,14 @@
 
 - ffmpeg wählt bei HLS-Streams automatisch einen Videostream (normalerweise höchste Auflösung) und einen Audiostream (der mit den meisten Kanälen, sonst vermutlich den ersten). Alle anderen enthaltenen Streams werden nicht aufgezeichnet.
 
-- ffmpeg-all nimmt alle im HLS-Stream enthaltenen Streams auf (Video- und Audio). Dadurch kann je nach Stream eine hohe Datenrate und damit Dateigröße entstehen. Zudem ist die CPU-Auslastung höher. Diese Option ist daher mit Bedacht zu verwenden.
+- ffmpeg-all nimmt alle im HLS-Stream enthaltenen Streams auf (Video und Audio). Dadurch kann je nach Stream eine hohe Datenrate und damit Dateigröße entstehen. Diese Option ist daher mit Bedacht zu verwenden.
 
-- vlc nimmt bei HLS-Streams den Videostream mit der höchsten Auflösung und alle Audiostreams auf, ist aber nicht so zuverlässig. Für HLS-Streams oder generell Videostreams empfiehlt sich daher ffmpeg.
+- vlc nimmt bei HLS-Streams den Videostream mit der höchsten Auflösung und alle Audiostreams auf.
 
 - mplayer kann zwar an sich Video, ist in AWAS aber nur für Audio vorgesehen.
 
-- streamripper kann kein HTTPS und manche Einstellungen von Shoutcast- oder Icecast-Servern nicht korrekt verarbeiten.
+- streamripper kann kein HTTPS und kann manche Einstellungen von Shoutcast- oder Icecast-Servern nicht korrekt verarbeiten. streamripper ist durch seine Zuverlässigkeit zwar erste Wahl für normale Audiostreams, sollte aber immer zuvor mit einer kurzen Aufnahme ausprobiert werden.
 
-- vlc kann keine passwortgeschützten Streams verarbeiten. Für die anderen Ripper müssen die Daten in der URL angegeben werden (http://Benutzer:Passwort@url.com).
+- vlc kann keine passwortgeschützten Streams verarbeiten. Für die anderen Ripper müssen die Daten in der URL angegeben werden (http://Benutzer:Passwort@beispiel.de).
 
-- Werden in der Stream-URL Sonderzeichen wie ?, &, % oder = verwendet, kann es evtl. notwendig sein, die gesamte URL in Anführungszeichen ("") zu setzen.
+- Werden in der Stream-URL Sonderzeichen wie ?, &, % oder = verwendet, kann es evtl. notwendig sein, die gesamte URL in Anführungszeichen ("http://www.beispiel.de/?stream-adresse%mit-sonderzeichen") zu setzen.
