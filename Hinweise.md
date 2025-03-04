@@ -10,7 +10,7 @@
 
 - ffmpeg-all nimmt alle im HLS-Stream enthaltenen Streams auf (Video und Audio). Dadurch kann je nach Stream eine hohe Datenrate und damit Dateigröße entstehen. Diese Option ist daher mit Bedacht zu verwenden.
 
-- vlc nimmt bei HLS-Streams den Videostream mit der höchsten Auflösung und alle Audiostreams auf.
+- vlc nimmt bei HLS-Streams den Videostream mit der höchsten Auflösung und eine Auswahl von Audiostreams auf.
 
 - mplayer kann zwar an sich Video, ist in AWAS aber nur für Audio vorgesehen.
 
