@@ -18,4 +18,4 @@
 
 - vlc kann keine passwortgeschützten Streams verarbeiten. Für die anderen Ripper müssen die Daten in der URL angegeben werden (http://Benutzer:Passwort@beispiel.de).
 
-- Werden in der Stream-URL Sonderzeichen wie ?, &, % oder = verwendet, kann es evtl. notwendig sein, die gesamte URL in Anführungszeichen ("http://www.beispiel.de/?stream-adresse%mit-sonderzeichen") zu setzen.
+- Werden in der Stream-URL Sonderzeichen wie ?, &, % oder = verwendet, kann es evtl. notwendig sein, die gesamte URL in Anführungszeichen zu setzen ("http://www.beispiel.de/?stream-adresse%mit-sonderzeichen").
