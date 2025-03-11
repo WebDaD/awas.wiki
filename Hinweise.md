@@ -1,4 +1,4 @@
-- Datum/Uhrzeit und Dateiendung werden im Dateinamen automatisch angefügt. Im Feld Dateinamen muss daher nur eingegeben werden, was vor dem Datum stehen soll.
+- Datum/Uhrzeit und Dateiendung werden im Dateinamen automatisch angefügt. Im Feld Dateinamen muss daher nur eingegeben werden, was vor dem Datum stehen soll. Es dürfen keine Sonderzeichen oder Leerzeichen verwendet werden.
 
 - Für Videostreams ist ts als Dateityp zu bevorzugen.
 
