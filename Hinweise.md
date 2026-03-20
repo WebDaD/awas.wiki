@@ -2,7 +2,7 @@
 
 - Für Videostreams ist ts als Dateityp zu bevorzugen.
 
-- Für AAC-Streams ist als Dateityp mp4 zu wählen (für Streamripper nicht relevant).
+- Für AAC-Streams ist als Dateityp ts oder mp4 zu wählen (Empfehlung: ts).
 
 - Streamripper benötigt keinen Dateityp (es ist egal, was ausgewählt ist).
 
