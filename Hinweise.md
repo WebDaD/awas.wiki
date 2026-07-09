@@ -16,6 +16,6 @@
 
 - streamripper kann kein HTTPS und kann manche Einstellungen von Shoutcast- oder Icecast-Servern nicht korrekt verarbeiten. streamripper ist durch seine Zuverlässigkeit zwar erste Wahl für normale Audiostreams, sollte aber immer zuvor mit einer kurzen Aufnahme ausprobiert werden.
 
-- vlc kann keine passwortgeschützten Streams verarbeiten. Für die anderen Ripper müssen die Daten in der URL angegeben werden (http://Benutzer:Passwort@beispiel.de).
+- vlc, streamlink und yt-dlp können keine passwortgeschützten Streams verarbeiten. Für die anderen Ripper müssen die Daten in der URL angegeben werden (http://Benutzer:Passwort@beispiel.de).
 
 - Werden in der Stream-URL Sonderzeichen wie ?, &, % oder = verwendet, kann es evtl. notwendig sein, die gesamte URL in Anführungszeichen zu setzen ("http://www.beispiel.de/?stream-adresse%mit-sonderzeichen").
