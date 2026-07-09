@@ -14,6 +14,8 @@
 
 - vlc nimmt bei HLS-Streams den Videostream mit der höchsten Auflösung und eine Auswahl von Audiostreams auf.
 
+- streamlink nimmt bei HLS-Streams den Stream mit der höchsten Qualitätsstufe auf.
+
 - mplayer kann zwar an sich Video, ist in AWAS aber nur für Audio vorgesehen.
 
 - streamripper kann kein HTTPS und kann manche Einstellungen von Shoutcast- oder Icecast-Servern nicht korrekt verarbeiten. streamripper ist durch seine Zuverlässigkeit zwar erste Wahl für normale Audiostreams, sollte aber immer zuvor mit einer kurzen Aufnahme ausprobiert werden.
