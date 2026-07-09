@@ -4,7 +4,9 @@
 
 - Für AAC-Streams ist als Dateityp ts oder mp4 zu wählen (Empfehlung: ts).
 
-- Streamripper benötigt keinen Dateityp (es ist egal, was ausgewählt ist).
+- streamripper benötigt keinen Dateityp (es ist egal, was ausgewählt ist).
+
+- yt-dlp lädt bei HLS-Streams mit "Rückspulmöglichkeit" die gesamte auf dem Server verfügbare Zeit herunter und stoppt dann (keine Aufnahme des Livestreams!). yt-dlp für HLS-Livestreams ist nur mit yt-dlp-ffmpeg möglich.
 
 - ffmpeg wählt bei HLS-Streams automatisch einen Videostream (normalerweise höchste Auflösung) und einen Audiostream (der mit den meisten Kanälen, sonst vermutlich den ersten). Alle anderen enthaltenen Streams werden nicht aufgezeichnet.
 
