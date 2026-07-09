@@ -1,6 +1,6 @@
 _+++ Installation getestet unter Debian 12 Bookwork (Raspberry Pi OS Lite 64-bit) auf Raspberry Pi 4 +++_
 
-`apt-get install git vlc mplayer streamripper ffmpeg curl`  
+`apt-get install git vlc mplayer streamripper ffmpeg streamlink yt-dlp curl`  
 
 NTP Server eintragen:  
 `nano /etc/systemd/timesyncd.conf`  
